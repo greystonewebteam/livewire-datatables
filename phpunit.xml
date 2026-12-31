@@ -9,14 +9,8 @@
          cacheDirectory=".phpunit.cache"
          backupStaticProperties="false">
     <testsuites>
-        <testsuite name="Unit">
-            <directory suffix="UnitTest.php">./src</directory>
-        </testsuite>
-        <testsuite name="Browser">
-            <directory suffix="BrowserTest.php">./src</directory>
-        </testsuite>
-        <testsuite name="LegacyBrowser">
-            <directory suffix="Test.php">./legacy_tests/Browser</directory>
+        <testsuite name="Feature">
+            <directory suffix="Test.php">./tests/Feature</directory>
         </testsuite>
     </testsuites>
     <php>
