@@ -1,3 +1,3 @@
 <x-livewire-datatables::cell>
-    {{ $row->id }}
+    {{ $row->name }}
 </x-livewire-datatables::cell>

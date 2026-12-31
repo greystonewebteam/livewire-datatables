@@ -18,15 +18,15 @@ class TestDataTable extends DataTable
     public function columns(): array
     {
         return [
-            Column::make('Test'),
+            Column::make('Name')->sortable()->searchable(),
         ];
     }
 
     public function filters(): array
     {
         return [
-            Filter::select('Test')
-                ->options([]),
+            Filter::select('Name')
+                ->options(['one' => 'Option One', 'two' => 'Option Two']),
         ];
     }
 

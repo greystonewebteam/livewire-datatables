@@ -10,6 +10,8 @@ class TestModel extends Model
 {
     use HasFactory;
 
+    protected $guarded = [];
+
     protected static function newFactory()
     {
         return new class extends Factory
@@ -17,6 +19,7 @@ class TestModel extends Model
             public function definition()
             {
                 return [
+                    'name' => fake()->unique()->name(),
                 ];
             }
 
